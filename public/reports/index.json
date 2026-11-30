@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-11-29T12:28:57.150Z",
+  "generatedAt": "2026-11-30T12:29:50.559Z",
   "entries": [
+    {
+      "date": "2026-11-30",
+      "edition": "health",
+      "title": "晓报 · 健康 — 2026-11-30",
+      "lede": "",
+      "takeaway": "本期焦点显示，数字健康与可穿戴相关产品正加速进入临床和监管环节，但其真实世界证据、常规审批路径及成本效益仍需持续验证。临床决策也在转向个体化和风险沟通：新生儿预防接种需强化 misinformation 干预，老年体重管理应综合肌力、营养与功能状况，远程医疗则需通过透明报价和分级问诊弥合价格预期落差。 Roche的cobas liat Lesion检测组合获得美国FDA紧急使用授权，用于相关疾病检测。",
+      "path": "/reports/2026/11/30-health.md",
+      "sourceCount": 14
+    },
     {
       "date": "2026-11-29",
       "edition": "morning",
