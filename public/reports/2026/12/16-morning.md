@@ -62,10 +62,6 @@
 - 📍 Daring Fireball · 12月16日 · [原文](https://www.youtube.com/watch?v=6DPaNzHxq-w)
 - 概要：苹果投放的电视广告被外界视为iPhone Duo量产爬坡的重要信号。
 - 影响：若相关判断成立，苹果正扩大双机型iPhone产量，可能影响新品首批供货、渠道库存及竞争机型发布节奏。
-- **Copilot Money**
-- 📍 Daring Fireball · 12月14日 · [原文](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING)
-- 概要：Copilot Money上线下载服务，面向个人或开发者提供名为Copilot Money的金融相关AI工具，具体功能和定价需以产品页面为准。
-- 影响：生成式AI正进一步进入个人理财与金融辅助场景；产品需重点处理数据隐私、建议准确性和合规责任，否则可能给用户带来误导或财产风险。
 
 ## 中文 AI 社区
 
@@ -105,18 +101,18 @@
 
 **数据漏斗 · Funnel**
 
-- 收集：99 · 过滤：23 · 去重：14 · 治理：21 · 最终：20
+- 收集：99 · 过滤：23 · 去重：14 · 治理：21 · 最终：19
 
 | 数据源 | 收集 | 过滤 | 治理 | 最终 |
 | ------ | ----: | ----: | ----: | ----: |
-| tech_blogs | 40 | 14 | 7 | 2 |
-| blogs | 34 | 7 | 6 | 9 |
-| chinese_ai | 20 | 1 | 6 | 8 |
+| tech_blogs | 40 | 14 | 7 | 1 |
+| blogs | 34 | 7 | 6 | 8 |
+| chinese_ai | 20 | 1 | 6 | 7 |
 | newsletters | 4 | 1 | 1 | 0 |
-| product_updates | 1 | 0 | 0 | 1 |
+| product_updates | 1 | 0 | 0 | 0 |
 
 ---
 
 *祝你高效的一天！*
 
-模型：minimax-portal/MiniMax-M3 · 条目：20 · 过滤：1 · 治理：41 · AI/规则enriched：20/0 · 生成时间：2026-12-16T00:29:43.746475+00:00
+模型：minimax-portal/MiniMax-M3 · 条目：19 · 过滤：1 · 治理：41 · AI/规则enriched：19/0 · 生成时间：2026-12-16T00:29:43.746475+00:00
