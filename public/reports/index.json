@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-17T12:30:13.181Z",
+  "generatedAt": "2026-12-18T00:30:11.092Z",
   "entries": [
+    {
+      "date": "2026-12-18",
+      "edition": "morning",
+      "title": "晓报 · 要闻 — 2026-12-18",
+      "lede": "",
+      "takeaway": "本期要闻聚焦人工智能在开发、医疗、金融与公共事务中的落地及治理：Claude Code 强化分支审查与工具权限控制，EmbeddingGemma 支持生物医学多模态数据的私有化检索，Google Finance 则把实时行情与生成式分析带到移动端。与此同时，OpenAI 评估生成式 AI 对选民信息获取和选举安全的影响，提示高风险场景仍需强化溯源、防滥用与透明度。",
+      "path": "/reports/2026/12/18-morning.md",
+      "sourceCount": 17
+    },
     {
       "date": "2026-12-17",
       "edition": "morning",
