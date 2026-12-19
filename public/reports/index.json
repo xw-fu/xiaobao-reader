@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-18T12:30:52.439Z",
+  "generatedAt": "2026-12-19T00:29:55.125Z",
   "entries": [
+    {
+      "date": "2026-12-19",
+      "edition": "morning",
+      "title": "晓报 · 要闻 — 2026-12-19",
+      "lede": "",
+      "takeaway": "本期要闻聚焦人工智能工具的可验证性与开发生态升级：FlashProve 通过提升证明效率、扩展上下文并加强架构隐藏，支持核验模型服务承诺；Claude Code 开放 MCP Skills，并改进命令调用与权限控制。与此同时，两组摄影师评测与年度评选显示，多机协同正成为移动影像创作和跨设备生产力的新趋势，设备竞争也将更多延伸至组合式体验。",
+      "path": "/reports/2026/12/19-morning.md",
+      "sourceCount": 22
+    },
     {
       "date": "2026-12-18",
       "edition": "morning",
